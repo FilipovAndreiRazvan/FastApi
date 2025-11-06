@@ -1,0 +1,2 @@
+class GetAllProjectsQuery:
+  pass
